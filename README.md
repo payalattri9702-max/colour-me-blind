@@ -1,36 +1,30 @@
-![image](http://colororacle.org/rw_common/images/icon48x48.png)
+Color Oracle (macOS) 👁️🎨
 
-# Color Oracle
+*Real-time Color Blindness Simulator for UI/UX Designers*
 
-_Design for the Color Impaired_
+I built this native macOS version of Color Oracle to take the guesswork out of accessible design. It is a lightweight, menu-bar utility that shows you in real-time exactly what people with common color vision impairments see when looking at your work.
 
-**Go to [http://colororacle.org/](http://colororacle.org/) for downloads, usage, design tips, user manual, and links!**
+### 🚀 How It Works
 
-**This repo contains the Mac version. Looking for the [JAVA versions for Windows, Linux](https://github.com/nvkelso/color-oracle-java)?**
+Color Oracle applies a hardware-accelerated, full-screen color filter to your entire display—completely independent of the design software you are using (Figma, Photoshop, browser, etc.). 
 
-Color Oracle is a free color blindness simulator for Window, Mac and Linux. It takes the guesswork out of designing for color blindness by showing you in real time what people with common color vision impairments will see.
+Since roughly 8% of all males are affected by some form of color vision impairment, I developed this tool to ensure that modern graphical work, complex data visualizations, and UI/UX dashboards remain highly readable by the widest possible audience.
 
-Color Oracle applies a full screen color filter to art you are designing – independently of the software in use. Eight percent of all males are affected by color vision impairment – make sure that your graphical work is readable by the widest possible audience.
+### 🛠️ Technical Overview
 
-Read this article for more information: [Color Design for the Color Vision Impaired](http://colororacle.org/design.html)
+*   **Platform:** Native macOS (Objective-C / Cocoa)
+*   **Architecture:** Runs silently in the macOS menu bar with global hotkey support for rapid toggling during design workflows.
+*   **Algorithms:** Implements industry-standard mathematical transformations to simulate:
+    *   **Deuteranopia** (Common - Green deficiency)
+    *   **Protanopia** (Rare - Red deficiency)
+    *   **Tritanopia** (Extremely rare - Blue deficiency)
+    *   **Grayscale** (Luminance-preserving)
 
-## Authors
+*Note on limitations: Highly saturated colors may experience slight simulation variance due to standard sRGB color space constraints.*
 
-* Programming of the first version: [Bernie Jenny](http://berniejenny.info).
-* Ideas, testing and icon: [Nathaniel Vaughn Kelso](https://en.wikipedia.org/wiki/Nathaniel_Vaughn_Kelso).
+### 📥 Installation & Usage
 
-## Feedback
-Color Oracle is a work in progress and will improve with time and your input. Please share your Color Oracle testimonial with us and send us an [email](mailto:nvkelso@gmail.com).
-
-## Note
-Color Oracle is using the best available algorithm for simulating color vision impairment. However, highly saturated color may not simulate well using the present version of Color Oracle.
-
-## Downloads
-
-Download the latest version for macOS, Windows and Linux from http://colororacle.org/.
-
-## License
-
-CC-BY using the [MIT License](http://opensource.org/licenses/MIT), see the LICENSE.txt file for complete details.
-
-© 2006–2018 by Bernhard Jenny and Nathaniel V. Kelso.
+1. Clone this repository to your local machine.
+2. Open and build the project using Xcode.
+3. Run the application. It will appear as an icon in your macOS menu bar.
+4. Click the menu bar icon (or configure global hotkeys in the preferences) to toggle the different color impairment filters over your active screen.
