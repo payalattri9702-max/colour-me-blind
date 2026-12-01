@@ -1,4 +1,4 @@
-Color Oracle (macOS) 👁️🎨
+Implementation of Color Oracle (macOS) 👁️🎨
 
 *Real-time Color Blindness Simulator for UI/UX Designers*
 
